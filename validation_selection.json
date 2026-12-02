@@ -1,0 +1,49 @@
+{
+  "evaluation_split": "validation",
+  "threshold": 0.5,
+  "selected_l2_strength": 0.0001,
+  "candidates": [
+    {
+      "l2_strength": 0.0001,
+      "scores": {
+        "B": {
+          "accuracy": 0.7267221801665406,
+          "macro_f1": 0.6890124889056704
+        },
+        "C": {
+          "accuracy": 0.732778198334595,
+          "macro_f1": 0.697344193071238
+        }
+      },
+      "mean_macro_f1": 0.6931783409884542
+    },
+    {
+      "l2_strength": 0.001,
+      "scores": {
+        "B": {
+          "accuracy": 0.688115064345193,
+          "macro_f1": 0.584781348225457
+        },
+        "C": {
+          "accuracy": 0.6941710825132476,
+          "macro_f1": 0.5968666908387721
+        }
+      },
+      "mean_macro_f1": 0.5908240195321146
+    },
+    {
+      "l2_strength": 0.01,
+      "scores": {
+        "B": {
+          "accuracy": 0.6063588190764573,
+          "macro_f1": 0.3774740810556079
+        },
+        "C": {
+          "accuracy": 0.6063588190764573,
+          "macro_f1": 0.3774740810556079
+        }
+      },
+      "mean_macro_f1": 0.3774740810556079
+    }
+  ]
+}

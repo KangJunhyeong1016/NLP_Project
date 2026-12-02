@@ -1,0 +1,111 @@
+{
+  "seed": 42,
+  "group_counts": {
+    "둘 다 정답": 697,
+    "B 오답 → C 정답": 42,
+    "B 정답 → C 오답": 52,
+    "둘 다 오답": 246
+  },
+  "selected_cases": [
+    {
+      "group": "B 오답 → C 정답",
+      "sample_id": "1007",
+      "true_label": "Non-Sarcasm",
+      "prediction_a": "Sarcasm",
+      "prediction_b": "Sarcasm",
+      "prediction_c": "Non-Sarcasm",
+      "sarcasm_probability_b": "0.5188869452680515",
+      "sarcasm_probability_c": "0.42838431576452196"
+    },
+    {
+      "group": "B 오답 → C 정답",
+      "sample_id": "142",
+      "true_label": "Non-Sarcasm",
+      "prediction_a": "Sarcasm",
+      "prediction_b": "Sarcasm",
+      "prediction_c": "Non-Sarcasm",
+      "sarcasm_probability_b": "0.5837955053867026",
+      "sarcasm_probability_c": "0.37205025715140133"
+    },
+    {
+      "group": "B 오답 → C 정답",
+      "sample_id": "31",
+      "true_label": "Sarcasm",
+      "prediction_a": "Sarcasm",
+      "prediction_b": "Non-Sarcasm",
+      "prediction_c": "Sarcasm",
+      "sarcasm_probability_b": "0.39818490985329225",
+      "sarcasm_probability_c": "0.5097310933703143"
+    },
+    {
+      "group": "B 정답 → C 오답",
+      "sample_id": "925",
+      "true_label": "Sarcasm",
+      "prediction_a": "Sarcasm",
+      "prediction_b": "Sarcasm",
+      "prediction_c": "Non-Sarcasm",
+      "sarcasm_probability_b": "0.5375954790901264",
+      "sarcasm_probability_c": "0.41729631434376063"
+    },
+    {
+      "group": "B 정답 → C 오답",
+      "sample_id": "364",
+      "true_label": "Sarcasm",
+      "prediction_a": "Sarcasm",
+      "prediction_b": "Sarcasm",
+      "prediction_c": "Non-Sarcasm",
+      "sarcasm_probability_b": "0.5539704184386024",
+      "sarcasm_probability_c": "0.357741640696749"
+    },
+    {
+      "group": "B 정답 → C 오답",
+      "sample_id": "354",
+      "true_label": "Non-Sarcasm",
+      "prediction_a": "Sarcasm",
+      "prediction_b": "Non-Sarcasm",
+      "prediction_c": "Sarcasm",
+      "sarcasm_probability_b": "0.49763500543588257",
+      "sarcasm_probability_c": "0.7120650976378554"
+    },
+    {
+      "group": "둘 다 오답",
+      "sample_id": "239",
+      "true_label": "Sarcasm",
+      "prediction_a": "Sarcasm",
+      "prediction_b": "Non-Sarcasm",
+      "prediction_c": "Non-Sarcasm",
+      "sarcasm_probability_b": "0.4000703520469556",
+      "sarcasm_probability_c": "0.4804038071049139"
+    },
+    {
+      "group": "둘 다 오답",
+      "sample_id": "150",
+      "true_label": "Non-Sarcasm",
+      "prediction_a": "Sarcasm",
+      "prediction_b": "Sarcasm",
+      "prediction_c": "Sarcasm",
+      "sarcasm_probability_b": "0.7131121558010044",
+      "sarcasm_probability_c": "0.7556079438509081"
+    },
+    {
+      "group": "둘 다 오답",
+      "sample_id": "836",
+      "true_label": "Sarcasm",
+      "prediction_a": "Sarcasm",
+      "prediction_b": "Non-Sarcasm",
+      "prediction_c": "Non-Sarcasm",
+      "sarcasm_probability_b": "0.4420737858506919",
+      "sarcasm_probability_c": "0.49233701981189304"
+    },
+    {
+      "group": "둘 다 오답",
+      "sample_id": "106",
+      "true_label": "Sarcasm",
+      "prediction_a": "Sarcasm",
+      "prediction_b": "Non-Sarcasm",
+      "prediction_c": "Non-Sarcasm",
+      "sarcasm_probability_b": "0.44008017138529687",
+      "sarcasm_probability_c": "0.4996177592315159"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "split": "test",
+  "num_examples": 1037,
+  "test_file_sha256": "45284255c94611a3807db302a6f6c02238c023fc70642fa0933a0811cc3abf89",
+  "frozen_settings_sha256": "de02c0ce538196278ce2a7d1760dad5db24760161ad7c0375ba6844ef1408963",
+  "l2_strength": 0.0001,
+  "threshold": 0.5,
+  "models": {
+    "A": {
+      "accuracy": 0.549662487945998,
+      "macro_f1": 0.35469819539514624,
+      "f1_by_label": {
+        "Non-Sarcasm": 0.0,
+        "Sarcasm": 0.7093963907902925
+      },
+      "confusion": {
+        "Non-Sarcasm": {
+          "Non-Sarcasm": 0,
+          "Sarcasm": 467
+        },
+        "Sarcasm": {
+          "Non-Sarcasm": 0,
+          "Sarcasm": 570
+        }
+      }
+    },
+    "B": {
+      "accuracy": 0.7222757955641272,
+      "macro_f1": 0.7006038928230586,
+      "f1_by_label": {
+        "Non-Sarcasm": 0.6200527704485488,
+        "Sarcasm": 0.7811550151975684
+      },
+      "confusion": {
+        "Non-Sarcasm": {
+          "Non-Sarcasm": 235,
+          "Sarcasm": 232
+        },
+        "Sarcasm": {
+          "Non-Sarcasm": 56,
+          "Sarcasm": 514
+        }
+      }
+    },
+    "C": {
+      "accuracy": 0.712632594021215,
+      "macro_f1": 0.6919007625063808,
+      "f1_by_label": {
+        "Non-Sarcasm": 0.6119791666666666,
+        "Sarcasm": 0.7718223583460949
+      },
+      "confusion": {
+        "Non-Sarcasm": {
+          "Non-Sarcasm": 235,
+          "Sarcasm": 232
+        },
+        "Sarcasm": {
+          "Non-Sarcasm": 66,
+          "Sarcasm": 504
+        }
+      }
+    }
+  }
+}

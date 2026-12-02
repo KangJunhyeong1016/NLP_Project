@@ -1,0 +1,32 @@
+[
+  {
+    "id": "demo-1",
+    "context": "A: 우리 두 시에 만나기로 했지?\nB: 응, 지금 두 시 정각이야. 나도 방금 도착했어.",
+    "response": "A: 와, 시간 약속 정말 잘 지키네.",
+    "expected_label": "Non-Sarcasm"
+  },
+  {
+    "id": "demo-2",
+    "context": "A: 우리 두 시에 만나기로 했지?\nB: 응, 미안. 한 시간 늦었는데 이제 도착했어.",
+    "response": "A: 와, 시간 약속 정말 잘 지키네.",
+    "expected_label": "Sarcasm"
+  },
+  {
+    "id": "demo-3",
+    "context": "A: 이 자료를 정리하려면 한 시간은 걸릴 것 같아.\nB: 내가 표를 미리 만들어 뒀어. 숫자만 넣으면 끝이야.",
+    "response": "A: 와, 덕분에 금방 끝났네.",
+    "expected_label": "Non-Sarcasm"
+  },
+  {
+    "id": "demo-4",
+    "context": "A: 조금 전에 정리한 파일 어디 있어?\nB: 내가 실수로 지웠어. 백업도 없어서 처음부터 다시 해야 했잖아.",
+    "response": "A: 와, 덕분에 금방 끝났네.",
+    "expected_label": "Sarcasm"
+  },
+  {
+    "id": "demo-5",
+    "context": "A: 오늘 보낸 서류 확인했어?\nB: 응, 그런데 첨부 파일을 열 수가 없어.",
+    "response": "A: 미안, PDF로 다시 보내줄게.",
+    "expected_label": "Non-Sarcasm"
+  }
+]
